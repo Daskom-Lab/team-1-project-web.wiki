@@ -1,0 +1,1 @@
+kode ini mungkin berguna = upgraddaskom2111
